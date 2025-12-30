@@ -1,0 +1,1 @@
+pyinstaller --onefile --windowed  --name Sistema_Monetizacion monetizacion.py
